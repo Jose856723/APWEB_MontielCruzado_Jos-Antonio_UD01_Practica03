@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="index.css">
+    <meta name="author" content="José Antonio Montiel Cruzado">
+</head>
+<body>
+    <img src="imagenes/IAT-LOGOTIPO.jpg" alt="Logo de Alan Turing">
+    <main>
+        <form action="procesarincidencia.php" method="post">
+            <fieldset>
+                <legend>Nueva Incidencia</legend>
+                <div class="elemento-formulario">
+                    <Label>Profesor *:</Label>
+                    <input type="text">
+                </div>
+                <div class="elemento-formulario">
+                    <label>Correo electrónico *:</label>
+                    <input type="text">
+                </div>
+                <div class="elemento-formulario">
+                    <label>Departamento *:</label>
+                    <input list="departamentos" name="departamento">
+                    <datalist id="departamentos">
+                        <option value="Informática">
+                        <option value="Inglés">
+                        <option value="Orientación">
+                    </datalist>
+                </div>
+                <div class="elemento-formulario">
+                    <label>Aula *:</label>
+                    <input type="text">
+                </div>
+                <div class="elemento-formulario">
+                    <label>Día de la incidencia *:</label>
+                    <input type="week">
+                </div>
+                <div class="elemento-formulario">
+                    <label>Hora de la incidencia *:</label>
+                    <input type="time">
+                </div>
+                <div class="elemento-formulario">
+                    <label>Imagen de la inidencia (opcional): </label>
+                    <input type="file">
+                </div>
+                <button>Enviar incidencia</button> <button>Borrar formulario</button>
+            </fieldset>
+        </form>
+    </main>
+    <footer>
+        <p>Síguenos</p>
+        <a href="https://www.facebook.com/cpifpalanturing"><img src="imagenes/icons8-facebook-48.png"></a>
+        <a href="https://x.com/cpifpalanturing"><img src="imagenes/icons8-twitter-48.png">
+        </a>
+        <a href="https://www.instagram.com/cpifpalanturing/"><img src="imagenes/icons8-instagram-48.png"></a>
+        <a href="https://www.youtube.com/@cpifpalanturing"><img src="imagenes/icons8-youtube-48.png"></a>
+        <a href="https://fpalanturing.es/"><img src="imagenes/icons8-website-48.png"></a>
+    </footer>
+</body>
+</html>
